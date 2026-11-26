@@ -6,6 +6,10 @@
 
 - `CLAUDE.md` — 全プロジェクト共通の指示。各PCの `~/.claude/CLAUDE.md` から読み込む
 - `japanese-style-guide.md` — 日本語の書き方ガイド(直訳・硬い表現の言い換え表)。`CLAUDE.md` から読み込む
+- `unity/CLAUDE.md` — Unity 作品共通の運用ルール。`UnityProjects/CLAUDE.md` の控え
+- `unity/ProjectTemplate/` — 新規 Unity 作品のテンプレート(作品用 CLAUDE.md、docs、work、エージェント定義、.gitignore、.gitattributes、SETUP.md)。`UnityProjects/_ProjectTemplate/` の控え
+
+`unity/` の中身は控えなので、`UnityProjects` 側を直したらこちらにもコピーしてコミットする。
 
 ## 新しいPCでのセットアップ
 
